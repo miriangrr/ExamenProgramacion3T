@@ -62,6 +62,7 @@ public class Main {
 
                 case 3:
                     System.out.println("--------------------------3 consulta---------------------------");
+                    
 
 
 

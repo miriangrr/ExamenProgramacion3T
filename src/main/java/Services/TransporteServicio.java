@@ -121,11 +121,16 @@ public class TransporteServicio {
 
 
     public void getEstadisticasDuracion() {
-        IntSummaryStatistics EstadisticasViaj = viajes.stream()
+        IntSummaryStatistics estadisticasViaj = viajes.stream()
                 .mapToInt(Viaje::getDuracionMinutos)
                 .summaryStatistics();
 
+        System.out.println("Media: " + estadisticasViaj.getAverage());
+        System.out.println("Duración mínima: " + estadisticasViaj.getMin());
+        System.out.println("Duración máxima: " + estadisticasViaj.getMax());
+        System.out.println("Suma total de minutos: " + estadisticasViaj.getSum());
     }
+
 
     //Consulta 11 — Viajes gratuitos o de bajo coste
 
